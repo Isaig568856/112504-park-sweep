@@ -22,5 +22,17 @@
       "mode": "entry"
     },
     "outcome": "success"
+  },
+  {
+    "operation": "set-gate",
+    "request": {
+      "gate": "lower-out",
+      "mode": "exit-only"
+    },
+    "reply": {
+      "gate_version": 21,
+      "mode": "exit-only"
+    },
+    "outcome": "success"
   }
 ]
