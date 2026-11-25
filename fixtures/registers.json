@@ -1,0 +1,101 @@
+{
+  "segments": [
+    "visitor",
+    "gorge",
+    "lower",
+    "exit"
+  ],
+  "paths": [
+    [
+      "visitor",
+      "gorge"
+    ],
+    [
+      "gorge",
+      "lower"
+    ],
+    [
+      "lower",
+      "exit"
+    ],
+    [
+      "gorge",
+      "exit"
+    ]
+  ],
+  "alternate": [
+    "visitor",
+    "lower"
+  ],
+  "closed": [
+    "gorge",
+    "lower"
+  ],
+  "passes": [
+    {
+      "pass": "group-8",
+      "people": [
+        "guest-a",
+        "guest-b",
+        "guest-c"
+      ]
+    }
+  ],
+  "seen_exit": [
+    "guest-a"
+  ],
+  "manual_exit_claim": [
+    "guest-b"
+  ],
+  "sweep": {
+    "id": "sweep-2",
+    "segments": [
+      "gorge"
+    ],
+    "observed_before_alternate": true
+  },
+  "gates": {
+    "west-2": {
+      "edge": [
+        "visitor",
+        "gorge"
+      ],
+      "mode": "both"
+    },
+    "lower-out": {
+      "edge": [
+        "lower",
+        "exit"
+      ],
+      "mode": "exit-only"
+    }
+  },
+  "person_observations": [
+    {
+      "person": "guest-a",
+      "segment": "gorge",
+      "kind": "enter",
+      "at": "2028-07-03T10:02:00+08:00"
+    },
+    {
+      "person": "guest-a",
+      "segment": "exit",
+      "kind": "exit",
+      "at": "2028-07-03T10:45:00+08:00"
+    },
+    {
+      "person": "guest-b",
+      "segment": "exit",
+      "kind": "manual_exit",
+      "at": "2028-07-03T10:46:00+08:00"
+    },
+    {
+      "person": "guest-c",
+      "segment": "lower",
+      "kind": "inside",
+      "at": "2028-07-03T10:42:00+08:00"
+    }
+  ],
+  "sweep_time": "2028-07-03T10:48:00+08:00",
+  "alternate_open_time": "2028-07-03T10:51:00+08:00"
+}

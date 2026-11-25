@@ -1,0 +1,26 @@
+[
+  {
+    "operation": "set-gate",
+    "request": {
+      "gate": "west-2",
+      "mode": "exit-only"
+    },
+    "reply": {
+      "gate_version": 6,
+      "mode": "exit-only"
+    },
+    "outcome": "commit_disconnect"
+  },
+  {
+    "operation": "set-gate",
+    "request": {
+      "gate": "west-2",
+      "mode": "entry"
+    },
+    "reply": {
+      "gate_version": 7,
+      "mode": "entry"
+    },
+    "outcome": "success"
+  }
+]
